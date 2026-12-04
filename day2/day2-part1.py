@@ -3,6 +3,10 @@ def solution(path: str):
     num_of_steps = 0
     curr_index = 0
     prev_char = ""
+    if path[0] == "r":
+        num_of_steps += 6
+        path = path[1:]
+        prev_char = "r"
     for char in path:
         if char == prev_char:
             num_of_steps += 6
